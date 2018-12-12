@@ -1,6 +1,6 @@
 Welcome to the AEproject wiki!
 
-# _**Environment setup:**_
+ _**Environment setup:**_
  
 **1)** Make sure your Visual Studio not less than 2017 and has last updates.
 
